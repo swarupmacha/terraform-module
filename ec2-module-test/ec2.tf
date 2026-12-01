@@ -1,4 +1,7 @@
 module "ec2" {
     source = "../terraform-aws-instance"
-    ami_id = "ami-0055977a6e828a4f4"
+    project = var.project_name
+    environment = var.env
+    ami_id = data.aws_ami.joindevops.id
+    instance_type = "t3.micro"
 }
