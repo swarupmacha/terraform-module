@@ -6,7 +6,7 @@ locals {
     }
 
     ec2_final_tags = merge(
-        var.common_tags,
+        local.common_tags,
         var.tags
     )
 }
